@@ -5,32 +5,36 @@ description: Defines the preferred code folder structure
 
 The following defines a typical code folder structure:
 
-- components (#1)
-- graphql (#2)
-  - mocks
-    - fragments.ts
-    - mutations.ts
-    - queries.ts
-    - subscriptions.ts
-  - fragments.graphql
-  - mutations.graphql
-  - queries.graphql
-  - subscriptions.graphql
-- lib (#3)
-- pages/screens (#4)
-- utils (#5)
-- constants.ts (#6)
-- types.ts (#7)
+```
+├── components/ (#1)
+├── graphql/ (#2)
+│   ├── mocks/
+│   │   ├── fragments.ts
+│   │   ├── mutations.ts
+│   │   ├── queries.ts
+│   │   └── subscriptions.ts
+│   ├── fragments.graphql
+│   ├── mutations.graphql
+│   ├── queries.graphql
+│   └── subscriptions.graphql
+├── lib/ (#3)
+├── pages/screens/ (#4)
+├── utils/ (#5)
+├── constants.ts (#6)
+└── types.ts (#7)
+```
 
 In addition, each "section" of an application should be divided into "domains", typically characterised by product teams. Each will manage their own domain, but may utilise shared code from core or other domains.
 
-- domains
-  - domain1
-    - [repeat above folder structure]
-  - domain2
-    - [repeat above folder structure]
-  - domain3
-    - [repeat above folder structure]
+```
+└── domains/
+    ├── domain1/
+    │   └── [repeat above folder structure]
+    ├── domain2/
+    │   └── [repeat above folder structure]
+    └── domain3/
+        └── [repeat above folder structure]
+```
 
 This pattern lives in the root folder and is repeated throughout domains.
 
