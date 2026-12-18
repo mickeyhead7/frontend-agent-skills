@@ -2,5 +2,9 @@
   "name": "frontend-agent-skills",
   "version": "0.1.0",
   "description": "Skills and rules that guide an AI coding assistant through frontend work - acceptance criteria, technical planning, building, code review and debugging.",
-  "author": { "name": "Mark Head" }
+  "author": { "name": "Mark Head" },
+  "license": "MIT",
+  "dependencies": [
+    { "name": "mattpocock-skills", "marketplace": "claude-plugins-official" }
+  ]
 }
