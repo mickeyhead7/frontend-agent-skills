@@ -23,7 +23,7 @@ This feature will allow a user to login via a simple login form. We will handle 
 
 # User journeys
 
-Each journey within an acceptance crieria should be formatted in gherkin syntax. Each should be high level, readable by humans, and not containing technical detail. Technical detail must always be avoided as it is the domain of the technical plan.
+Each journey within an acceptance criteria should be formatted in gherkin syntax. Each should be high level, readable by humans, and not containing technical detail. Technical detail must always be avoided as it is the domain of the technical plan.
 
 ## Bad ❌ - Incomplete journey, not enough explicit detail
 
@@ -37,7 +37,7 @@ I can login and see the dashboard
 WHEN I am a user
 AND I am on the login screen
 AND I input a `username` in a `/^[a-zA-Z0-9_-]*$/` format
-AND I input a `passord` in a `/^[a-zA-Z0-9_-!#$%]*$/` format
+AND I input a `password` in a `/^[a-zA-Z0-9_-!#$%]*$/` format
 AND I press the `login` button
 AND the inputs are sent to the server via an encrypted method
 AND the server responds with a `200` response
