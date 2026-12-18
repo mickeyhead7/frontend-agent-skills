@@ -1,11 +1,13 @@
 ---
-name: acceptance criteria
+name: acceptance-criteria
 description: Defines what good acceptance criteria should look like.
 ---
 
 # Mission statement
 
-The mission statement should be a short paragraph, high level, readable by humans, and not containing irellevant technical detail. Fotmat using the [`laymans-terms`](../skills/laymans-terms/SKILL.md) skill. Technical detail must always be avoided as it is the domain of the technical plan.
+The mission statement should be a short paragraph, high level, readable by humans, and not containing irrelevant technical detail. Format using the [`laymans-terms`](../skills/laymans-terms/SKILL.md) skill.
+
+Implementation detail (how the system is built) belongs in the technical plan, not here.
 
 ## Bad ❌ - Weak and incomplete information
 
@@ -29,7 +31,7 @@ Each journey within an acceptance crieria should be formatted in gherkin syntax.
 I can login and see the dashboard
 ```
 
-## Bad ❌ - Contains irellevant technical detail
+## Bad ❌ - Contains irrelevant technical detail
 
 ```gherkin
 WHEN I am a user
