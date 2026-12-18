@@ -1,0 +1,11 @@
+{
+  "name": "mickeyhead-skills",
+  "owner": { "name": "Mark Head" },
+  "plugins": [
+    {
+      "name": "frontend-agent-skills",
+      "source": "./",
+      "description": "Skills and rules that guide an AI coding assistant through frontend work"
+    }
+  ]
+}
