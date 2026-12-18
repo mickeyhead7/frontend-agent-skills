@@ -7,7 +7,7 @@ description: Use this skill to create acceptance criteria. Use when asked to "cr
 
 Every set of acceptance criteria starts with a mission statement. It is a short, high-level, human-centric description of what the feature is for. It does not require technical detail. It will guide every journey that follows.
 
-If the user has not provided one, ask for it. Use the `grill-me` skill to draw it out: who is the user, what are they trying to do, and why does it matter? Do not invent a mission statement for the user. You may propose a draft from what they have told you, but they must confirm it.
+If the user has not provided one, ask for it. Use the `grilling` skill to draw it out: who is the user, what are they trying to do, and why does it matter? Do not invent a mission statement for the user. You may propose a draft from what they have told you, but they must confirm it.
 
 Do not continue until the mission statement is confirmed. If one cannot be established, exit.
 
@@ -15,7 +15,7 @@ Use the [`acceptance-criteria`](../rules/acceptance-criteria.md) rule for defini
 
 # Step 1 - Define the scope
 
-Use the `grill-me` skill to establish the boundaries of the mission statement:
+Use the `grilling` skill to establish the boundaries of the mission statement:
 
 * Who are the users or roles involved?
 * What is in scope? What is explicitly out of scope?

@@ -24,7 +24,7 @@ Use the refined criteria for the rest of this session.
 Look for anything still unknown that the plan depends on.
 
 * Read the existing code that the feature will touch, so the plan fits what is already there.
-* Use the `grill-me` skill to ask the developer about anything that cannot be answered from the code, such as choices between different approaches, limits, or things outside this codebase.
+* Use the `grilling` skill to ask the developer about anything that cannot be answered from the code, such as choices between different approaches, limits, or things outside this codebase.
 * Pause and ask rather than guessing. Do not continue until every question that would change the plan is answered.
 
 # Step 3 - Produce the plan

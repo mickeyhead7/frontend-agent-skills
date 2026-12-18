@@ -9,7 +9,7 @@ If the error has not been identified, then pause and ask the developer.
 
 # Step 1 - Ask for additional context
 
-Use the `grill-me` skill to obtain as much additional context and or supporting information as required to satisfactorily define the error. You do not need to identify a fix at this point.
+Use the `grilling` skill to obtain as much additional context and or supporting information as required to satisfactorily define the error. You do not need to identify a fix at this point.
 
 You can continue if the developer is unable to provide any additional context.
 

@@ -1,0 +1,12 @@
+name: frontend-agent-skills
+version: 0.1.0
+description: Skills and rules that guide an AI coding assistant through frontend work - acceptance criteria, technical planning, building, code review and debugging.
+authors:
+- Mark Head
+targets:
+- claude
+includes: auto
+dependencies:
+  apm:
+  # `grilling` is used by create-acceptance-criteria, create-technical-plan and debug-error.
+  - mattpocock/skills/skills/productivity/grilling#v1.3.2
