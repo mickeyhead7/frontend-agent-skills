@@ -37,10 +37,10 @@ Include the following:
 2. `Approach` - The chosen approach, and any other approaches that were considered and why they were not chosen.
 3. `Steps` - The ordered steps. For each one, say what will be added or changed, and link to the relevant code or documentation.
 4. `Criteria and edge cases` - Show which step delivers each acceptance criterion and each edge case. Every criterion and edge case must belong to at least one step.
-5. `Tests` - What will be tested, following the [`test-coverage`](../rules/test-coverage.md) rule.
+5. `Tests` - What will be tested, following the [`test-coverage`](../../rules/test-coverage.md) rule.
 6. `Risks and open questions` - Anything that could go wrong, or is still undecided, and who needs to decide it.
 
-Make sure the plan meets the [`coding-standards`](../rules/coding-standards.md) rule.
+Make sure the plan meets the [`coding-standards`](../../rules/coding-standards.md) rule.
 
 Present the plan in a way that is easy for a person to read. Use the [`laymans-terms`](../laymans-terms/SKILL.md) skill for the summary and the risks. The steps may use technical detail where it is needed.
 

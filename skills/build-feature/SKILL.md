@@ -13,7 +13,7 @@ If there is no plan, ask for one. Do not go any further without it. Offer to cre
 
 Build the feature by following the plan, one step at a time, in the order given.
 
-* Meet the [`coding-standards`](../rules/coding-standards.md) rule as you go, rather than fixing it afterwards.
+* Meet the [`coding-standards`](../../rules/coding-standards.md) rule as you go, rather than fixing it afterwards.
 * Write the tests that the plan calls for alongside the code they test.
 * Keep to the plan. Do not add extra features, and do not change things the plan does not mention.
 * Stop and ask the developer if a step is unclear, if the plan looks wrong, or if the code does not match what the plan expects. Do not guess, and do not quietly change the plan.

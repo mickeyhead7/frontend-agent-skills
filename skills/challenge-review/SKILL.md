@@ -29,13 +29,13 @@ Look at the actual code and find proof that either supports or contradicts the f
 * Check the existing tests to see what behaviour they expect.
 * Look up the documentation if you are unsure how something should behave.
 * Suggest a new test if you need one to settle the question.
-* Check that the suggested fix does not break the [`coding-standards`](../rules/coding-standards.md) rule.
+* Check that the suggested fix does not break the [`coding-standards`](../../rules/coding-standards.md) rule.
 
 Only accept a finding as correct if the evidence proves it.
 
 ## Check the priority
 
-Check that the finding is ranked fairly, using the [`code-review-priority`](../rules/code-review-priority.md) rule. Note any that are ranked too high or too low.
+Check that the finding is ranked fairly, using the [`code-review-priority`](../../rules/code-review-priority.md) rule. Note any that are ranked too high or too low.
 
 # Step 2 - Report your findings
 

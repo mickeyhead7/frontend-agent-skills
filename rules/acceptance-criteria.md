@@ -5,7 +5,7 @@ description: Defines what good acceptance criteria should look like.
 
 # Mission statement
 
-The mission statement should be a short paragraph, high level, readable by humans, and not containing irellevant technical detail. Fotmat using the [`laymans-terms`](../laymans-terms/SKILL.md) skill. Technical detail must always be avoided as it is the domain of the technical plan.
+The mission statement should be a short paragraph, high level, readable by humans, and not containing irellevant technical detail. Fotmat using the [`laymans-terms`](../skills/laymans-terms/SKILL.md) skill. Technical detail must always be avoided as it is the domain of the technical plan.
 
 ## Bad ❌ - Weak and incomplete information
 

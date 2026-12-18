@@ -36,11 +36,11 @@ Read the code for things that would fail when it runs.
 
 ## Are the standards met?
 
-Check the changes against the [`coding-standards`](../rules/coding-standards.md) rule.
+Check the changes against the [`coding-standards`](../../rules/coding-standards.md) rule.
 
 # Step 2 - Report findings
 
-Rank each finding using the [`code-review-priority`](../rules/code-review-priority.md) rule.
+Rank each finding using the [`code-review-priority`](../../rules/code-review-priority.md) rule.
 
 For each finding, say what is wrong, where it is, and why it matters to the person using the screen. Suggest a fix. If something might be unfinished but you cannot tell, say so and ask, rather than guessing.
 
