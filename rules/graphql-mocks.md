@@ -9,7 +9,7 @@ GraphQL fragment, query, mutation, and subscription mocks can be used in multipl
 
 Mocks live in `graphql/mocks`, in a single file per type (`fragments.ts`, `mutations.ts`, `queries.ts`, `subscriptions.ts`), as defined in [`folder-structure`](./folder-structure.md). All mocks of the same type are exported from the same file, e.g. every query mock lives in `graphql/mocks/queries.ts`.
 
-Follow the naming conventions set out in the [`graphql`](./graphql.md) rule. Exported mocks are camelCase, suffixed with the type and `Mock`, e.g. `authAccountUserQueryMock` for the `AuthAccount_User` query.
+Follow the naming conventions set out in the [`graphql`](./graphql.md) rule. Exported mocks are camelCase, prefixed with `generate` to make clear that they generate mock data, and suffixed with the type and `Mock`, e.g. `generateAuthAccount_UserQueryMock` for the `AuthAccount_User` query. Keep the `_` that separates the `Page` from the `Object` in the operation name. This applies to every fragment, mutation, query, and subscription mock.
 
 # Tooling
 
@@ -87,7 +87,7 @@ import { faker } from '@faker-js/faker';
 
 import { type AuthAccount_UserFragment, Status } from '../../generated/graphql';
 
-export const authAccountUserFragmentMock = (
+export const generateAuthAccount_UserFragmentMock = (
   overrides: Partial<AuthAccount_UserFragment> = {}
 ): AuthAccount_UserFragment => ({
   __typename: 'User',
@@ -115,9 +115,9 @@ import {
   type AuthAccount_UserQuery,
   type AuthAccount_UserQueryVariables,
 } from '../../generated/graphql';
-import { authAccountUserFragmentMock } from './fragments';
+import { generateAuthAccount_UserFragmentMock } from './fragments';
 
-export const authAccountUserQueryMock = (
+export const generateAuthAccount_UserQueryMock = (
   overrides: Partial<AuthAccount_UserQuery['user']> = {}
 ): MockedResponse<AuthAccount_UserQuery, AuthAccount_UserQueryVariables> => ({
   request: {
@@ -125,7 +125,7 @@ export const authAccountUserQueryMock = (
   },
   result: {
     data: {
-      user: authAccountUserFragmentMock(overrides),
+      user: generateAuthAccount_UserFragmentMock(overrides),
     },
   },
 });
@@ -147,9 +147,9 @@ import {
   type AuthAccount_UserUpdateMutation,
   type AuthAccount_UserUpdateMutationVariables,
 } from '../../generated/graphql';
-import { authAccountUserFragmentMock } from './fragments';
+import { generateAuthAccount_UserFragmentMock } from './fragments';
 
-export const authAccountUserUpdateMutationMock = (
+export const generateAuthAccount_UserUpdateMutationMock = (
   variables: AuthAccount_UserUpdateMutationVariables = {
     firstname: faker.person.firstName(),
     lastname: faker.person.lastName(),
@@ -161,7 +161,7 @@ export const authAccountUserUpdateMutationMock = (
   },
   result: {
     data: {
-      updateUser: authAccountUserFragmentMock(variables),
+      updateUser: generateAuthAccount_UserFragmentMock(variables),
     },
   },
 });
@@ -180,9 +180,9 @@ import {
   type Auth_UserAvatarSubscription,
   type Auth_UserAvatarSubscriptionVariables,
 } from '../../generated/graphql';
-import { authUserAvatarFragmentMock } from './fragments';
+import { generateAuth_UserAvatarFragmentMock } from './fragments';
 
-export const authUserAvatarSubscriptionMock = (
+export const generateAuth_UserAvatarSubscriptionMock = (
   overrides: Partial<Auth_UserAvatarSubscription['user']> = {}
 ): MockedResponse<Auth_UserAvatarSubscription, Auth_UserAvatarSubscriptionVariables> => ({
   request: {
@@ -190,7 +190,7 @@ export const authUserAvatarSubscriptionMock = (
   },
   result: {
     data: {
-      user: authUserAvatarFragmentMock(overrides),
+      user: generateAuth_UserAvatarFragmentMock(overrides),
     },
   },
 });

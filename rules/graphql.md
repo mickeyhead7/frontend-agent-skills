@@ -17,6 +17,7 @@ GraphQL operations and fragments should be named in the following format. Do not
 
 * `Domain` - Specifies the domain (or team) that the operation belongs to
 * `Page` (optional) - Specifies the page/screen that the operation is used on. Omit for global operations
+* `_` - A literal underscore separating the `Domain` and `Page` from the `Object`. Always include it, even when `Page` is omitted, e.g. `Auth_UserAvatar`
 * `Object` - The object in use
 * `Modifier` (optional) - A modifier of the object, e.g. when selecting only certain fields for differing purposes, such as `Avatar` or `Status` for `User`
 
