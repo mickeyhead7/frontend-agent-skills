@@ -10,17 +10,21 @@ A skill is a set of steps the assistant follows to do a job, such as reviewing c
 
 ## The skills
 
-### [`create-acceptance-criteria`](skills/create-acceptance-criteria/SKILL.md)
+### [`acceptance-criteria`](skills/acceptance-criteria/SKILL.md)
 
 Writes the list of things a feature must do before it counts as finished, starting from nothing. It first asks you for a short mission statement that says what the feature is for. It then asks questions to build out the scope, each journey a user might take, and the unusual situations. You get a finished list, plus any questions that are still open.
 
-### [`create-technical-plan`](skills/create-technical-plan/SKILL.md)
+### [`technical-plan`](skills/technical-plan/SKILL.md)
 
-Turns a finished list of things a feature must do into a step-by-step plan for building it. The list must already exist, made with the `create-acceptance-criteria` skill. First it settles any open questions in the list and looks for missing steps and unusual situations, and asks you about anything unclear. The plan shows which step delivers each requirement. It does not build anything.
+Turns a finished list of things a feature must do into a step-by-step plan for building it. The list must already exist, made with the `acceptance-criteria` skill. First it settles any open questions in the list and looks for missing steps and unusual situations, and asks you about anything unclear. The plan shows which step delivers each requirement. It does not build anything.
 
 ### [`build-feature`](skills/build-feature/SKILL.md)
 
-Builds a new feature by following a plan made by the `create-technical-plan` skill. It works one step at a time, meets the coding standards, writes the tests, and checks the result against the plan. It stops and asks you if the plan is unclear or looks wrong.
+Builds a new feature by following a plan made by the `technical-plan` skill. It works one step at a time, meets the coding standards, writes the tests, and checks the result against the plan. It stops and asks you if the plan is unclear or looks wrong.
+
+### [`pr-description`](skills/pr-description/SKILL.md)
+
+Writes the description for a pull request, for both people and assistants to read. It needs the finished list of things the feature must do (from the `acceptance-criteria` skill), the plan (from the `technical-plan` skill), and the changes on your branch. It reports the mission statement, each change with its importance and how to check it, which of the requirements are covered, and where the work differs from the plan. It only writes the description. It does not open the pull request.
 
 ### [`code-review`](skills/code-review/SKILL.md)
 
@@ -32,7 +36,7 @@ Takes the report from the `code-review` skill and tests whether each finding is 
 
 ### [`debug-error`](skills/debug-error/SKILL.md)
 
-Helps you find out why something is going wrong. It asks you questions, finds the cause, and suggests a fix. It only applies the fix if you say yes.
+Helps you find out why something is going wrong. It asks you questions, finds the cause, ranks how urgent the error is, and suggests a fix. It only applies the fix if you say yes.
 
 ### [`debug-sentry-error`](skills/debug-sentry-error/SKILL.md)
 
@@ -51,10 +55,6 @@ The main list of standards. It brings together the rules below so that skills ca
 ### [`acceptance-criteria`](rules/acceptance-criteria.md)
 
 Describes what a good list of "things a feature must do" looks like. It has a short mission statement that anyone can read, and each user journey is written in plain steps, with no technical detail.
-
-### [`code-review-priority`](rules/code-review-priority.md)
-
-Sorts review findings into high, medium, and low importance, so the most serious problems come first.
 
 ### [`extract-logic`](rules/extract-logic.md)
 
@@ -87,6 +87,10 @@ Makes sure a change does not break something that already worked. It checks the 
 ### [`optimise-memoization`](rules/optimise-memoization.md)
 
 Memoization means remembering the result of slow work so it is not repeated. This rule uses it where it saves time, and removes it where it only adds clutter.
+
+### [`priority`](rules/priority.md)
+
+Sorts code changes, review findings, and errors into high, medium, and low importance, so the most serious problems come first.
 
 ### [`single-purpose`](rules/single-purpose.md)
 

@@ -1,13 +1,13 @@
 ---
-name: create-technical-plan
+name: technical-plan
 description: Use this skill to run a planning session and create a technical plan for building a feature. Use when asked to "create a technical plan", "plan this feature". This skill gathers requirements, looks for missed criteria and edge cases, and then produces a plan that a developer or agent can follow.
 ---
 
 # Step 0 - Gather requirements
 
-This planning session needs one thing: the acceptance criteria, created previously using the [`create-acceptance-criteria`](../create-acceptance-criteria/SKILL.md) skill.
+This planning session needs one thing: the acceptance criteria, created previously using the [`acceptance-criteria`](../acceptance-criteria/SKILL.md) skill.
 
-If they are missing, ask for them before going any further. Do not write them as part of this session. Point the developer to the `create-acceptance-criteria` skill instead.
+If they are missing, ask for them before going any further. Do not write them as part of this session. Point the developer to the `acceptance-criteria` skill instead.
 
 # Step 1 - Find missed criteria and edge cases
 

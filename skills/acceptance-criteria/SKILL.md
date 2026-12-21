@@ -1,5 +1,5 @@
 ---
-name: create-acceptance-criteria
+name: acceptance-criteria
 description: Use this skill to create acceptance criteria. Use when asked to "create acceptance criteria", "write acceptance criteria", "draft acceptance criteria", "define what done looks like". This skill starts from a mission statement, then works with the developer to build out journeys, edge cases, and a complete set of acceptance criteria.
 ---
 

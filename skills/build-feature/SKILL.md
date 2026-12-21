@@ -5,9 +5,9 @@ description: Use this skill to build a feature. Use when asked to "build a featu
 
 # Step 0 - Gather the plan
 
-Building a feature needs a technical plan. It should have been created using the [`create-technical-plan`](../create-technical-plan/SKILL.md) skill.
+Building a feature needs a technical plan. It should have been created using the [`technical-plan`](../technical-plan/SKILL.md) skill.
 
-If there is no plan, ask for one. Do not go any further without it. Offer to create one with the `create-technical-plan` skill.
+If there is no plan, ask for one. Do not go any further without it. Offer to create one with the `technical-plan` skill.
 
 # Step 1 - Build the feature
 
