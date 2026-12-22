@@ -24,7 +24,7 @@ Builds a new feature by following a plan made by the `technical-plan` skill. It 
 
 ### [`pr-description`](skills/pr-description/SKILL.md)
 
-Writes the description for a pull request, for both people and assistants to read. It needs the finished list of things the feature must do (from the `acceptance-criteria` skill), the plan (from the `technical-plan` skill), and the changes on your branch. It reports the mission statement, each change with its importance and how to check it, which of the requirements are covered, and where the work differs from the plan. It only writes the description. It does not open the pull request.
+Writes the description for a pull request, for both people and assistants to read. It needs the finished list of things the feature must do (from the `acceptance-criteria` skill), the plan (from the `technical-plan` skill), and the changes on your branch. It reports the mission statement, a short summary of what changed, why, where, and the behaviour to expect as a result, and where the work differs from the plan. It only writes the description. It does not open the pull request.
 
 ### [`code-review`](skills/code-review/SKILL.md)
 
