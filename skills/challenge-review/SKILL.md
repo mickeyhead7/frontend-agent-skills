@@ -35,7 +35,7 @@ Only accept a finding as correct if the evidence proves it.
 
 ## Check the priority
 
-Check that the finding is ranked fairly, using the [`code-review-priority`](../../rules/code-review-priority.md) rule. Note any that are ranked too high or too low.
+Check that the finding is ranked fairly, using the [`priority`](../../rules/priority.md) rule. Note any that are ranked too high or too low.
 
 # Step 2 - Report your findings
 

@@ -17,6 +17,8 @@ You can continue if the developer is unable to provide any additional context.
 
 Identify the root cause of the error in the codebase based on the information provided and any additional context if provided by the developer.
 
+Rank the error using the [`priority`](../../rules/priority.md) rule, so the developer can see how urgent it is.
+
 Use the [`laymans-terms`](../laymans-terms/SKILL.md) skill to provide a brief summary of the cause.
 
 # Step 3 - Propose a fix
