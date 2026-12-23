@@ -1,9 +1,9 @@
 ---
 name: priority
-description: Ranks items such as code changes, review findings, and errors in priority order.
+description: Provides an urgency ranking for any code change, review finding, or error.
 ---
 
-Rank each item in order of risk. This applies to code changes, review criteria and findings, and errors being debugged. Risk means what is at stake if the item is wrong, unfinished, or left unfixed:
+Rank each item in order of urgency, defined by what is at stake if the item is wrong, unfinished, or left unaddressed. An item is anything that needs attention in the code, such as a code change, a review finding, or an error. This is separate from the [`risk`](./risk.md) rule, which ranks how sensitive the area touched by an item is.
 
 1. [HIGH] - Broken features, critical issues or regression
 2. [MEDIUM] - Questionable, incomplete, or fragile logic
@@ -11,8 +11,10 @@ Rank each item in order of risk. This applies to code changes, review criteria a
 
 ## Applying the ranking
 
-* **Code changes** - Rank by the risk the change carries for existing behaviour. A [HIGH] change is one that touches critical behaviour or could cause a regression, not one that is known to be broken.
-* **Review criteria and findings** - Rank by how serious the problem is if it ships. A [HIGH] finding is a broken feature or regression, and should be fixed first.
-* **Errors** - Rank by how much the error harms users and how often it happens. A [HIGH] error stops users completing a core task, or is happening widely.
+Rank by how urgently the item needs attention. Define by the criteria in the [`risk`](./risk.md) rule, and by the following additional criteria:
 
-List items from highest to lowest. Report all rankings using the `laymans-terms` skill.
+* Is a feature already broken?
+* How serious is the item if it reaches users?
+* Does the item affect users often, or only in rare situations?
+
+An item in a [HIGH] risk area should be ranked higher than the same item in a [LOW] risk area.

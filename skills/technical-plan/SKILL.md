@@ -42,7 +42,7 @@ Include the following:
 
 Make sure the plan meets the [`coding-standards`](../../rules/coding-standards.md) rule.
 
-Present the plan in a way that is easy for a person to read. Use the [`laymans-terms`](../laymans-terms/SKILL.md) skill for the summary and the risks. The steps may use technical detail where it is needed.
+Present the plan in a way that is easy for a person to read. Use the [`laymans-terms`](../../rules/laymans-terms.md) rule for the summary and the risks. The steps may use technical detail where it is needed.
 
 # Step 4 - Confirm the plan
 

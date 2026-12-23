@@ -44,7 +44,7 @@ Rank each finding using the [`priority`](../../rules/priority.md) rule.
 
 For each finding, say what is wrong, where it is, and why it matters to the person using the screen. Suggest a fix. If something might be unfinished but you cannot tell, say so and ask, rather than guessing.
 
-Write the report using the [`laymans-terms`](../laymans-terms/SKILL.md) skill.
+Write the report using the [`laymans-terms`](../../rules/laymans-terms.md) rule.
 
 # Step 3 - Implement changes
 

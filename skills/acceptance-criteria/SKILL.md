@@ -44,7 +44,7 @@ Confirm each edge case with the developer; they may not be needed. Complete and 
 
 # Step 5 - Provide the acceptance criteria
 
-Provide the finished acceptance criteria using the [`laymans-terms`](../laymans-terms/SKILL.md) skill for the prose parts. Use the [`acceptance-criteria`](../../rules/acceptance-criteria.md) rule for definitions of good user journeys and edge cases. Provide the acceptance criteria in the following format:
+Provide the finished acceptance criteria using the [`laymans-terms`](../../rules/laymans-terms.md) rule for the prose parts. Use the [`acceptance-criteria`](../../rules/acceptance-criteria.md) rule for definitions of good user journeys and edge cases. Provide the acceptance criteria in the following format:
 
 1. `Mission statement` - The confirmed, human-centric desired outcome of the feature
 2. `Scope` - Users involved, what is in scope, and what is out of scope

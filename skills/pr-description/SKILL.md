@@ -23,9 +23,9 @@ Work out the following:
 * What was actually changed - from the diff
 * Where the change differs from the technical plan - compare the diff with the plan. Note anything planned but not done, anything done but not planned, and anything done differently
 
-Do not describe every change. Roll them into one short summary. Rank the changes using the [`priority`](../../rules/priority.md) rule, where the level shows how much risk a change carries for existing behaviour, not that it is broken, and give the most weight in the summary to the highest-ranked ones.
+Do not describe every change. Roll them into one short summary. Rank the changes using the [`risk`](../../rules/risk.md) rule, where the level shows how much risk a change carries for existing behaviour, not that it is broken, and give the most weight in the summary to the highest-ranked ones.
 
-Write all prose using the [`laymans-terms`](../laymans-terms/SKILL.md) skill.
+Write all prose using the [`laymans-terms`](../../rules/laymans-terms.md) rule.
 
 # Step 2 - Report
 

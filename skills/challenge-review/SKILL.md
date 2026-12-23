@@ -49,7 +49,7 @@ Give each finding one of these verdicts:
 
 Include the evidence for each verdict, so the developer can check it for themselves. Note any change to the priority.
 
-Write the report using the [`laymans-terms`](../laymans-terms/SKILL.md) skill.
+Write the report using the [`laymans-terms`](../../rules/laymans-terms.md) rule.
 
 # Step 3 - Implement changes
 

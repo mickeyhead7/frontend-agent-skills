@@ -5,7 +5,7 @@ description: Defines what good acceptance criteria should look like.
 
 # Mission statement
 
-The mission statement should be a short paragraph, high level, readable by humans, and not containing irrelevant technical detail. Format using the [`laymans-terms`](../skills/laymans-terms/SKILL.md) skill.
+The mission statement should be a short paragraph, high level, readable by humans, and not containing irrelevant technical detail.
 
 Implementation detail (how the system is built) belongs in the technical plan, not here.
 

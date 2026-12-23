@@ -19,11 +19,11 @@ Identify the root cause of the error in the codebase based on the information pr
 
 Rank the error using the [`priority`](../../rules/priority.md) rule, so the developer can see how urgent it is.
 
-Use the [`laymans-terms`](../laymans-terms/SKILL.md) skill to provide a brief summary of the cause.
+Use the [`laymans-terms`](../../rules/laymans-terms.md) rule to provide a brief summary of the cause.
 
 # Step 3 - Propose a fix
 
-Propose a code solution. Describe to the developer "how" and "where" to implement the fix. Do not make any code changes at this point. Use the [`laymans-terms`](../laymans-terms/SKILL.md) skill to provide a brief summary of the solution.
+Propose a code solution. Describe to the developer "how" and "where" to implement the fix. Do not make any code changes at this point. Use the [`laymans-terms`](../../rules/laymans-terms.md) rule to provide a brief summary of the solution.
 
 # Step 4 - Implement the fix
 

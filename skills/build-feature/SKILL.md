@@ -29,7 +29,7 @@ When every step is done, check the work.
 
 # Step 3 - Report
 
-Report what was built using the [`laymans-terms`](../laymans-terms/SKILL.md) skill. Include:
+Report what was built using the [`laymans-terms`](../../rules/laymans-terms.md) rule. Include:
 
 1. `Built` - What was built, with links to the main code.
 2. `Differences from the plan` - Anything done differently, and why.

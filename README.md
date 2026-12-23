@@ -42,9 +42,9 @@ Helps you find out why something is going wrong. It asks you questions, finds th
 
 Does the same job as `debug-error`, but starts from an error that was recorded in Sentry, a tool that collects errors from live apps. You give it the error's identification number.
 
-### [`laymans-terms`](skills/laymans-terms/SKILL.md)
+### [`explain`](skills/explain/SKILL.md)
 
-Makes the assistant explain things in short, simple sentences that anyone can follow. Other skills use it when they report back to you.
+Explains something in short, simple sentences that anyone can follow. Use it when something is too technical or you do not understand it. It asks what you want explained if you have not said, then answers using the `laymans-terms` rule.
 
 ## The rules
 
@@ -72,6 +72,10 @@ GraphQL is how an app asks a server for data. This rule sets how those requests 
 
 A mock is a pretend response used in place of a real server. This rule sets how mocks of GraphQL requests are made. They use fake but realistic data, and they are fully typed so mistakes are caught early. They can be reused in tests and stories.
 
+### [`laymans-terms`](rules/laymans-terms.md)
+
+Makes the assistant explain things in short, simple sentences that anyone can follow. Skills use it when they report back to you.
+
 ### [`no-higher-order-functions`](rules/no-higher-order-functions.md)
 
 Avoids wrapping one component inside another function to give it extra features. Hooks, which are small reusable pieces of logic, are used instead, because they are easier to follow.
@@ -90,7 +94,11 @@ Memoization means remembering the result of slow work so it is not repeated. Thi
 
 ### [`priority`](rules/priority.md)
 
-Sorts code changes, review findings, and errors into high, medium, and low importance, so the most serious problems come first.
+Sorts any code change, review finding, or error into high, medium, and low urgency, so the most serious items come first. It builds on the `risk` rule, adding questions about how serious the item is and how often it affects users.
+
+### [`risk`](rules/risk.md)
+
+Sorts code changes into high, medium, and low risk, based on how sensitive the part of the app they touch is. It works for changes that are only proposed as well as changes that have already been made. Changes to critical or shared areas rank highest, and small visual or wording changes rank lowest.
 
 ### [`single-purpose`](rules/single-purpose.md)
 

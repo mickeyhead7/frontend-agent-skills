@@ -1,9 +1,9 @@
 ---
 name: laymans-terms
-description: Use this skill to provide a explanation in human-understandable terms. Use when asked to "explain in layman's terms", "explain to me", "describe to me", "help me understand".
+description: Defines how to provide an explanation in clear and simple human-understandable terms.
 ---
 
-Provide an explanation in plain, simple terms that a human can understand without cognitive overload. Follow these rules:
+Always provide an explanation in plain, simple terms that a human can understand without cognitive overload. Follow these rules:
 
 * Use only terms a child (10-13 years old) can understand
 * Keep the explanation brief
