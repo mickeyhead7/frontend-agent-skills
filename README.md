@@ -56,6 +56,10 @@ The main list of standards. It brings together the rules below so that skills ca
 
 Describes what a good list of "things a feature must do" looks like. It has a short mission statement that anyone can read, and each user journey is written in plain steps, with no technical detail.
 
+### [`code-comments`](rules/code-comments.md)
+
+Sets how notes inside code are written. A note explains why something is done, not what the code does. It is kept short, and notes that are out of date or commented-out code are removed.
+
 ### [`extract-logic`](rules/extract-logic.md)
 
 Moves complicated working-out code out of screen components and into its own small, testable pieces. Very simple one-line logic is left where it is.

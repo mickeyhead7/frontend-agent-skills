@@ -5,6 +5,7 @@ description: Coding standards to meet.
 
 The following rules apply when applying coding standards:
 
+* [`code-comments`](./code-comments.md)
 * [`extract-logic`](./extract-logic.md)
 * [`folder-structure`](./folder-structure.md)
 * [`graphql`](./graphql.md)
