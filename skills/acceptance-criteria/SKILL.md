@@ -3,6 +3,10 @@ name: acceptance-criteria
 description: Use this skill to create acceptance criteria. Use when asked to "create acceptance criteria", "write acceptance criteria", "draft acceptance criteria", "define what done looks like". This skill starts from a mission statement, then works with the developer to build out journeys, edge cases, and a complete set of acceptance criteria.
 ---
 
+# How to ask questions
+
+Ask only one question at a time. Never send a list of questions in one message. Wait for the developer to answer each question before asking the next, and do not move on to the next step until the current question is answered. If an answer raises a new question, ask that next. This applies to every step below, including when using the `grilling` skill.
+
 # Step 0 - Gather the mission statement
 
 Every set of acceptance criteria starts with a mission statement. It is a short, high-level, human-centric description of what the feature is for. It does not require technical detail. It will guide every journey that follows.
@@ -15,7 +19,7 @@ Use the [`acceptance-criteria`](../../rules/acceptance-criteria.md) rule for def
 
 # Step 1 - Define the scope
 
-Use the `grilling` skill to establish the boundaries of the mission statement:
+Use the `grilling` skill to establish the boundaries of the mission statement. Ask about each of the following in turn, one question at a time:
 
 * Who are the users or roles involved?
 * What is in scope? What is explicitly out of scope?
@@ -32,7 +36,7 @@ Confirm the list with the developer. Add, remove, or merge journeys until they a
 
 # Step 3 - Build out each journey
 
-For each confirmed journey, work with the developer to write explicit, logical steps, including inputs and desired outcomes that can be tested. Write them using the [`acceptance-criteria`](../../rules/acceptance-criteria.md) rule. Ask questions if anything is unclear; never fill a gap with a guess.
+For each confirmed journey, work with the developer to write explicit, logical steps, including inputs and desired outcomes that can be tested. Write them using the [`acceptance-criteria`](../../rules/acceptance-criteria.md) rule. Ask questions one at a time if anything is unclear; never fill a gap with a guess.
 
 Each criterion must be testable: someone must be able to say pass or fail without asking what was meant.
 
@@ -40,7 +44,7 @@ Each criterion must be testable: someone must be able to say pass or fail withou
 
 Look for steps, inputs, or outcomes that have not been covered. Consider things like loading states, error handling, empty inputs, invalid inputs, repeated actions, and interruptions.
 
-Confirm each edge case with the developer; they may not be needed. Complete and refine each one that is needed. Ask questions if needed.
+Confirm each edge case with the developer one at a time; they may not be needed. Complete and refine each one that is needed. Ask questions one at a time if needed.
 
 # Step 5 - Provide the acceptance criteria
 

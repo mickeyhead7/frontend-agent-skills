@@ -3,6 +3,10 @@ name: technical-plan
 description: Use this skill to run a planning session and create a technical plan for building a feature. Use when asked to "create a technical plan", "plan this feature". This skill gathers requirements, looks for missed criteria and edge cases, and then produces a plan that a developer or agent can follow.
 ---
 
+# How to ask questions
+
+Ask only one question at a time. Never send a list of questions in one message. Wait for the developer to answer each question before asking the next, and do not move on to the next step until the current question is answered. If an answer raises a new question, ask that next. This applies to every step below, including when using the `grilling` skill.
+
 # Step 0 - Gather requirements
 
 This planning session needs one thing: the acceptance criteria, created previously using the [`acceptance-criteria`](../acceptance-criteria/SKILL.md) skill.
@@ -13,9 +17,9 @@ If they are missing, ask for them before going any further. Do not write them as
 
 Read the acceptance criteria and check them for anything that would stop a plan being written.
 
-* Resolve every item listed under `Open questions` with the developer.
+* Resolve every item listed under `Open questions` with the developer, one at a time.
 * Look for gaps, missing steps, and unusual situations that the criteria do not cover.
-* Agree any changes with the developer before using them.
+* Agree any changes with the developer, one at a time, before using them.
 
 Use the refined criteria for the rest of this session.
 
@@ -24,8 +28,8 @@ Use the refined criteria for the rest of this session.
 Look for anything still unknown that the plan depends on.
 
 * Read the existing code that the feature will touch, so the plan fits what is already there.
-* Use the `grilling` skill to ask the developer about anything that cannot be answered from the code, such as choices between different approaches, limits, or things outside this codebase.
-* Pause and ask rather than guessing. Do not continue until every question that would change the plan is answered.
+* Use the `grilling` skill to ask the developer, one question at a time, about anything that cannot be answered from the code, such as choices between different approaches, limits, or things outside this codebase.
+* Pause and ask rather than guessing. Do not continue until every question that would change the plan is answered, each one asked and answered before the next.
 
 # Step 3 - Produce the plan
 
