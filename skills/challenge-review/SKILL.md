@@ -3,12 +3,20 @@ name: challenge-review
 description: Use this skill to challenge a code review made by the code-review skill. Use when asked to "challenge the review", "check the review findings", "is this review correct". This skill tests each finding without bias and gives a verdict on whether it is true.
 ---
 
+# Start from fresh
+
+Assume no prior knowledge of what is being challenged. A challenge must be unbiased, so it must not be shaped by earlier work.
+
+* Forget everything from earlier in this session about the feature, its code, and how it was planned, built, or reviewed. This includes any work done earlier in the session on acceptance criteria, a technical plan, or the review itself, and any code written or discussed.
+* Do not rely on memory of earlier conversation as the review, the criteria, or the evidence. Use only what the developer provides for this challenge, and what is found in the code.
+* Even if the review, acceptance criteria, or a technical plan are provided, start from fresh. Read them as if seeing them for the first time, and form your own understanding of the change from the code itself. Do not assume the code does what the criteria or plan say it does, or that the review describes it correctly.
+
 # Step 0 - Gather review criteria
 
 This challenge needs the following:
 
-1. The review to challenge. This is the report from the [`code-review`](../code-review/SKILL.md) skill. If it is not provided, ask for it before going any further.
-2. The acceptance criteria that the review was measured against. If they are not provided, ask for them.
+1. The review to challenge. This is the report from the [`code-review`](../code-review/SKILL.md) skill. It must be provided for this challenge, for example pasted or as a file. Do not use a review remembered from earlier in the session. If it is not provided, ask for it before going any further.
+2. The acceptance criteria that the review was measured against. They must also be provided for this challenge, not remembered from earlier in the session. If they are not provided, ask for them.
 3. The branch that was reviewed and the branch it was compared against. If they are not provided, use the current branch and the main branch.
 
 # Step 1 - Test each finding

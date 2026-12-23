@@ -3,11 +3,19 @@ name: code-review
 description: Use this skill to review frontend code changes for work that is unfinished or broken. Use when asked to "review my code", "review my branch", "check my changes". This skill checks the changes against the goal, looks for missing pieces and breakages, and recommends fixes.
 ---
 
+# Start from fresh
+
+Assume no prior knowledge of what is being reviewed. A review must be unbiased, so it must not be shaped by earlier work.
+
+* Forget everything from earlier in this session about the feature, its code, and how it was planned or built. This includes any work done earlier in the session on acceptance criteria or a technical plan, and any code written or discussed.
+* Do not rely on memory of earlier conversation as the review criteria. Use only what the developer provides for this review, and what is found in the code.
+* Even if acceptance criteria or a technical plan are provided as review criteria, start the review from fresh. Read them as if seeing them for the first time, and form your own understanding of the change from the code itself. Do not assume the code does what the criteria or plan say it does.
+
 # Step 0 - Gather review criteria
 
 This review needs three things:
 
-1. The acceptance criteria. These are the things the change must do to count as finished. If they are not provided, ask for them before going any further.
+1. The acceptance criteria. These are the things the change must do to count as finished. They must be provided for this review, for example pasted or as a file. Do not use criteria remembered from earlier in the session. If they are not provided, ask for them before going any further.
 2. The branch to review. If it is not provided, review the current branch.
 3. The branch to compare against. If it is not provided, compare against the main branch.
 
