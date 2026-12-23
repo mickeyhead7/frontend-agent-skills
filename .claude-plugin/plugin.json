@@ -5,6 +5,7 @@
   "author": { "name": "Mark Head" },
   "license": "MIT",
   "dependencies": [
-    { "name": "mattpocock-skills", "marketplace": "claude-plugins-official" }
+    { "name": "mattpocock-skills", "marketplace": "claude-plugins-official" },
+    { "name": "simple-english", "marketplace": "simple-english" }
   ]
 }

@@ -16,3 +16,4 @@ Always provide an explanation in plain, simple terms that a human can understand
 * Provide links to any code or technical documentation
 * Do not repeat information. If a topic or point is covered more than once, combine the information into a single point
 * Keep accuracy intact
+* Use the `simple-english` skill to write plain, simple English
